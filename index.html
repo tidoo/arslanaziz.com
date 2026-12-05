@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arslan Aziz, Android and full-stack engineer in Lahore</title>
+<meta name="description" content="Arslan Aziz builds Android apps and the web systems behind them. Senior software engineer in Lahore, Pakistan.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#eef0f8;--ink:#17163b;--soft:#55547a;--blue:#3b35d6;--night:#1c1854;--line:#cfd1e6}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 "Instrument Sans",system-ui,sans-serif}
+a{color:var(--blue);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid #e0359a;outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:flex-end;gap:24px;padding-top:24px}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+.hero{display:grid;grid-template-columns:1fr auto;gap:40px;align-items:end;padding:56px 0 40px}
+h1{font-size:clamp(3.4rem,11vw,7.6rem);font-weight:800;letter-spacing:-.035em;line-height:.92}
+.lede{font-size:1.3rem;max-width:34ch;margin-top:24px;color:var(--soft)}
+.me{width:200px;height:200px;border-radius:50% 50% 12px 50%;object-fit:cover}
+.stage{position:relative;background:var(--night);height:260px}
+canvas{display:block;width:100%;height:100%}
+.stage button{position:absolute;right:16px;bottom:14px;background:none;border:1px solid #8f8ad8;color:#fff;border-radius:99px;padding:5px 16px;font:inherit;font-size:.85rem;cursor:pointer}
+section{padding-top:88px}
+h2{font-size:2.3rem;font-weight:800;margin-bottom:32px}
+h3{font-size:1.35rem;font-weight:500}
+ul{list-style:none}
+.apps{display:grid;grid-template-columns:1fr 1fr;gap:40px 56px}
+.app{display:flex;gap:20px;align-items:flex-start}
+.app img{border-radius:18px;flex:none}
+.tech,.co,.when{color:var(--soft);font-size:.93rem}
+.tech{margin-top:6px}
+.jobs li{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:22px 0;border-top:1px solid var(--line)}
+.jobs p{max-width:62ch}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+footer{background:var(--night);color:#fff;margin-top:96px;padding:64px 0}
+footer a{color:#fff}footer h2{margin-bottom:12px}footer p+p{margin-top:16px}
+@media(max-width:720px){.hero,.apps,.skills,.jobs li{grid-template-columns:1fr}.me{width:120px;height:120px;order:-1}.jobs li{gap:4px}section{padding-top:64px}}
+</style></head><body>
+<header class="wrap"><nav aria-label="Sections"><a href="#apps">Apps</a><a href="#work">Work</a><a href="#contact">Contact</a></nav>
+<div class="hero"><div><h1>Arslan<br>Aziz</h1><p class="lede">I build Android apps and the web systems behind them. Senior software engineer in Lahore, with more than ten years of experience.</p></div>
+<img class="me" src="https://github.com/tidoo.png?size=480" alt="Portrait of Arslan Aziz"></div></header>
+<div class="stage"><canvas id="c" aria-hidden="true"></canvas><button id="b" type="button">Pause animation</button></div>
+<main class="wrap">
+<section id="apps"><h2>Apps I made and released</h2><ul class="apps"><li class="app"><img src="https://play-lh.googleusercontent.com/PJXcPTX1DcbrANE-ogSLU61rzDoq6AgH7SpOQTSJR14Ap3-1F49Ng-xvWgER9VuEJ8Fyg1fqzuBzJOBvT5A_Gw=s160" alt="" width="72" height="72" loading="lazy"><div><h3><a href="https://play.google.com/store/apps/details?id=com.tidoo.yagla">Yagla</a></h3><p>A shared grocery list that works offline, syncs between family members and sorts items into aisles in English and Roman Urdu.</p><p class="tech">Kotlin, Jetpack Compose, Supabase</p></div></li><li class="app"><img src="https://play-lh.googleusercontent.com/QVNVguUT-YgogU_EfbktBtZKZID_-Ewix-fi42JXpU4tEdJAyvNhaBDbQGsfsHkHffcoxXCEVOumI6JF0wg-Jg=s160" alt="" width="72" height="72" loading="lazy"><div><h3><a href="https://play.google.com/store/apps/details?id=com.tidoo.finlytics">Finlytics</a></h3><p>A family budget with one running balance. Entries queue while offline, and access rules are enforced in the database.</p><p class="tech">Kotlin, Room, PostgreSQL</p></div></li><li class="app"><img src="https://play-lh.googleusercontent.com/CxSd4Bbzl3-l7V4gmwma9UHXDv8_2SVFNDn9_cwyoxTWKVLcSGnn5UUeH0rFbC1lcdTrixv4jfa21OhPX-cZJbY=s160" alt="" width="72" height="72" loading="lazy"><div><h3><a href="https://play.google.com/store/apps/details?id=com.tidoo.flow">Flow</a></h3><p>A 90s-style music visualiser that reacts to audio from other apps, rendered at 60 frames a second.</p><p class="tech">Kotlin, OpenGL ES, FFT analysis</p></div></li><li class="app"><img src="https://play-lh.googleusercontent.com/QZeLTofReQypAa1ZdwUis669b5Mgn9NyZbGtZ2UsXLhdT3F113WFOgxnPab4Ixlvr_IsHCwoEWnNm4-XhkNPFg=s160" alt="" width="72" height="72" loading="lazy"><div><h3><a href="https://play.google.com/store/apps/details?id=com.tidoo.spacebro">SpaceBro</a></h3><p>A storage analyser that shows what is filling your phone and lets you swipe away large files. No account, no ads.</p><p class="tech">Android, on-device</p></div></li><li class="app"><img src="https://play-lh.googleusercontent.com/bho6OJWBhllMHu2q4QYAMFG1D7RTl-1JZm1VUvf6ve7jMI0D0QoXdoawXh6R7bVw0aZhwEE28CuqMfFtHdl5Oeg=s160" alt="" width="72" height="72" loading="lazy"><div><h3><a href="https://play.google.com/store/apps/details?id=com.tidoo.tidoowars">Tidoo Wars</a></h3><p>A tower defence game with five towers, each with three levels.</p><p class="tech">Game</p></div></li></ul></section>
+<section id="work"><h2>Where I have worked</h2><ul class="jobs"><li><p class="when"></p><div><h3>Senior Software Engineer</h3><p class="co">Digital Omega</p><p>Android for a buy-now-pay-later product, an HR platform across Android, Angular and NestJS, and a case-management system migration.</p></div></li><li><p class="when">2024 to 2025</p><div><h3>Senior Software Engineer</h3><p class="co">Augment Scale & Venture Studio</p><p>Took Android apps from concept to production and mentored the Android team.</p></div></li><li><p class="when">2023 to 2024</p><div><h3>Team Lead, Android</h3><p class="co">Software Alliance</p><p>Led a map-based social app and a digital wallet.</p></div></li><li><p class="when">2022 to 2023</p><div><h3>Software Engineer, Android</h3><p class="co">mlsm.io</p><p>Built a community app from scratch with mosque search and prayer-time notifications.</p></div></li><li><p class="when">2021 to 2022</p><div><h3>Team Lead, Android</h3><p class="co">Tiksom</p><p>Led a blockchain wallet covering transfers, top-ups and bill payments.</p></div></li><li><p class="when">2019 to 2021</p><div><h3>Senior Android Developer</h3><p class="co">SIXLOGICS</p><p>Shipped sports, rental marketplace and media-sharing apps.</p></div></li><li><p class="when">2016 to 2019</p><div><h3>Android and web developer</h3><p class="co">Earlier roles in Lahore and Riyadh</p><p>Play Store apps, an English-learning app, and PHP backends.</p></div></li></ul></section>
+<section><h2>What I work with</h2><div class="skills">
+<div><h3>Mobile</h3><p>Kotlin, Java, Kotlin Multiplatform, Jetpack Compose, Coroutines and Flow, Hilt, Koin, Room, Ktor, Retrofit</p></div>
+<div><h3>Web and backend</h3><p>Angular, React, Next.js, TypeScript, NestJS, Prisma, Node.js, PostgreSQL, Supabase, Docker</p></div>
+<div><h3>Working with AI</h3><p>I write repository specifications that keep coding agents inside the intended architecture, using Claude Code, Cursor and Codex.</p></div>
+</div></section>
+</main>
+<footer id="contact"><div class="wrap"><h2>Get in touch</h2><p>I am open to on-site roles in Lahore and remote roles anywhere.</p>
+<p><a href="https://linkedin.com/in/arslan-aziz">Message me on LinkedIn</a></p><p><a href="https://github.com/tidoo">GitHub</a> and <a href="https://play.google.com/store/apps/developer?id=tidoo">Google Play</a></p></div></footer>
+<script>
+(()=>{const c=document.getElementById('c'),x=c.getContext('2d'),b=document.getElementById('b');let w,h,t=0,px=.5,py=.5,on=!matchMedia('(prefers-reduced-motion: reduce)').matches,raf;
+function size(){w=c.width=c.clientWidth;h=c.height=c.clientHeight;for(let i=0;i<90;i++)draw()}
+function draw(){t+=.012;x.globalCompositeOperation='source-over';x.drawImage(c,-w*.006,-h*.012,w*1.012,h*1.024);x.fillStyle='rgba(28,24,84,.16)';x.fillRect(0,0,w,h);x.globalCompositeOperation='lighter';
+['#e0359a','#27c4e8','#7a6bff'].forEach((col,k)=>{x.beginPath();for(let i=0;i<=w;i+=6){const u=i/w,env=Math.sin(Math.PI*u),near=Math.exp(-Math.pow((u-px)*5,2));
+const y=h/2+env*(h*.17+near*h*.2*(1.2-py))*Math.sin(u*(9+k*4)+t*(2+k))*Math.cos(u*3-t+k);i?x.lineTo(i,y):x.moveTo(i,y)}x.strokeStyle=col;x.globalAlpha=.7;x.lineWidth=1.6;x.stroke();x.globalAlpha=1})}
+function loop(){draw();raf=requestAnimationFrame(loop)}
+function set(v){on=v;cancelAnimationFrame(raf);if(v)loop();b.textContent=v?'Pause animation':'Play animation'}
+b.onclick=()=>set(!on);c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();px=(e.clientX-r.left)/r.width;py=(e.clientY-r.top)/r.height});
+addEventListener('resize',size);size();set(on)})();
+</script></body></html>
