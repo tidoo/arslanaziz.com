@@ -1,0 +1,4 @@
+exclude:
+  - CLAUDE.md
+  - PROGRESS.md
+  - README.md
