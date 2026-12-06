@@ -3,6 +3,7 @@
 Newest first.
 
 ## 2026-12-07
+- Documented email setup in `CLAUDE.md`: Cloudflare Email Routing to Gmail, sending through Gmail SMTP.
 - Added `CLAUDE.md` (project guide) and `PROGRESS.md` (this log).
 - Added `_config.yml` so the docs are not published on the site.
 

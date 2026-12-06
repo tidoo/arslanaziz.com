@@ -9,6 +9,14 @@ Personal portfolio of Arslan Aziz. Live at https://arslanaziz.com.
 - A push to `main` deploys. It is live in about a minute.
 - `_config.yml` keeps the docs (`CLAUDE.md`, `PROGRESS.md`, `README.md`) out of the published site.
 
+## Email
+
+- Custom email on `@arslanaziz.com`.
+- Incoming: Cloudflare Email Routing forwards mail to `mohammad.arslan.aziz@gmail.com`.
+- Outgoing: Gmail "Send mail as" through Gmail SMTP, so replies go out from the custom address.
+- Setup guide followed: https://buildwithmudasir.com/blog/free-custom-business-email-gmail-cloudflare/
+- DNS for the domain is on Cloudflare. Keep the email DNS records (MX, SPF TXT) when changing DNS for the site.
+
 ## Files
 
 | File | Purpose |
